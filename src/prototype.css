@@ -54,7 +54,9 @@ body:has(.v2) {
   border-radius: 50%;
   background: transparent;
   color: #fff;
-  font: 700 10px system-ui, sans-serif;
+  font:
+    700 10px system-ui,
+    sans-serif;
   cursor: pointer;
 }
 
@@ -64,6 +66,10 @@ body:has(.v2) {
 }
 
 @media (max-width: 520px) {
-  .prototype-meta span { display: none; }
-  .prototype-meta { padding-left: 8px; }
+  .prototype-meta span {
+    display: none;
+  }
+  .prototype-meta {
+    padding-left: 8px;
+  }
 }
